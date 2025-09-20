@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/katie/A4-Upper-Lower-Bounds/build/tests-b12d07c_tests.cmake")
+  include("C:/Users/katie/A4-Upper-Lower-Bounds/build/tests-b12d07c_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT-b12d07c tests_NOT_BUILT-b12d07c)
+endif()

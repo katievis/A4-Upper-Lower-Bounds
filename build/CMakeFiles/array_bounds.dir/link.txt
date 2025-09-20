@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libarray_bounds.a CMakeFiles/array_bounds.dir/array_bounds.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libarray_bounds.a
